@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fcfcfb">
+  <title>CanSat · IRIS I and II · Viktor</title>
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link href="style.css" rel="stylesheet">
+  <script src="gallery.js" defer></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast"><div class="wrap bar">
+ <a href="./" class="brand" aria-label="Viktor’s profile"><img src="mark.svg" width="35" height="35" alt="">Viktor</a>
+ <nav aria-label="Portfolio"><a href="./">Profile</a><a href="cansat.html" aria-current="page">CanSat</a><a href="vex.html">VEX</a></nav>
+</div></header>
+<main id="main" class="wrap">
+
+<article class="story">
+<div class="pagehead">
+ <p class="eyebrow">IRIS I &amp; II &nbsp; / &nbsp; 2025–26 onwards</p>
+ <h1>CanSat</h1>
+ <p class="lead">CanSat is a competition about designing and building a miniature satellite.</p>
+</div>
+<nav class="jump" aria-label="CanSat sections">
+<a href="#iris-i">IRIS I</a><a href="#iris-ii">IRIS II</a><a href="#electronics">Electronics</a><a href="#station">Ground station</a><a href="#lessons">What I learnt</a><a href="#team">Credits</a>
+</nav>
+<section class="split mission">
+ <div>
+ <h2>The mission and my role</h2>
+ <p>Our team had two objectives.</p>
+ <ol><li>Measure telemetry data (temperature, pressure, acceleration and location) and send it back to the ground station to record it and analyse it.</li><li>Once the Can landed, it would drive back to home base autonomously.</li></ol>
+ <p>In our CanSat team, my role is the electronics designer and the designer &amp; programmer of the ground station.</p>
+ </div>
+ <figure class=""><a class="zoom" href="workbench.webp" aria-label="Enlarge IRIS I electronics and wiring inside the prototype"><img loading="lazy" src="workbench.webp" alt="IRIS I electronics and wiring inside the prototype"></a><figcaption>IRIS I on the workbench</figcaption></figure>
+</section>
+<section id="iris-i">
+ <div class="split launch">
+ <div><h2>IRIS I</h2><p>IRIS I was our first time trying CanSat (in the years 2025-26).</p>
+<p>When it came to testing it on launch day, everything broke: the radio antenna broke off, the GPS wouldn't connect, the gas sensor didn't turn on; and when it launched from the rocket the parachute got ripped off and we never found our CanSat.</p>
+<p>Although IRIS I turned out to be a bit of a fail, looking back, there was a lot to work and improve on, with IRIS II, through all these mistakes we made, we now know where things went wrong and how to make it a lot better. Details on all these improvements are listed under the IRIS II section.</p>
+<p>In retrospect, I think one of the biggest reasons it all went wrong is because we set ourselves a really difficult challenge: we wanted to make a mini satellite that could also drive back to us autonomously; the combination of all the mechanisms we had to make and fit into the small space made it so that there were a lot of things that could go wrong, which means inevitably a lot of those things did go wrong. However, this does not mean we will give up in solving these problems, and hopefully with our second attempt with IRIS II all these problems will get solved.</p></div>
+ <figure><video controls muted playsinline preload="metadata" aria-label="The rocket carrying IRIS I leaving the launch pad" src="launch.mp4#t=0.15"></video><figcaption>IRIS I on launch day</figcaption></figure>
+ </div>
+ <div class="build">
+ <figure class=""><a class="zoom" href="exploded.webp" aria-label="Enlarge Numbered exploded assembly of the satellite"><img loading="lazy" src="exploded.webp" alt="Numbered exploded assembly of the satellite"></a><figcaption>Exploded view of IRIS I</figcaption></figure>
+ <figure class=""><a class="zoom" href="wiring.webp" aria-label="Enlarge Exposed electronics and battery"><img loading="lazy" src="wiring.webp" alt="Exposed electronics and battery"></a><figcaption>Hand-wired electronics</figcaption></figure>
+ <figure class=""><a class="zoom" href="cad.webp" aria-label="Enlarge CAD model with the two red wheels"><img loading="lazy" src="cad.webp" alt="CAD model with the two red wheels"></a><figcaption>IRIS I in CAD</figcaption></figure>
+ </div>
+</section>
+<section id="iris-ii"><h2>What changed for IRIS II</h2>
+ <p>IRIS II is the current revision of the satellite that my team and I are working on, in which we are improving on every aspect that failed in our previous satellite.</p>
+ <table><thead><tr><th>What failed</th><th>How we are improving it</th></tr></thead><tbody><tr><th scope="row">The parachute ripping off.</th><td>The parachute will now be attached using metal parts and Kevlar cord for improved strength.</td></tr>
+<tr><th scope="row">The Can being very brittle (due to it being made of PLA).</th><td>The new design will be made with CNC metal endplates attached together using metal standoffs. All the forces will run through the metal parts, which are much stronger.</td></tr>
+<tr><th scope="row">The electronics breaking and disconnecting.</th><td>The new electronic design will use PCBs so there are fewer wires which can break from their solder joints and disconnect.</td></tr></tbody></table>
+ <figure class="wide"><a class="zoom" href="iris-assembly.png" aria-label="Enlarge IRIS II mechanical assembly, endplates, drive and recovery system"><img loading="lazy" src="iris-assembly.png" alt="IRIS II mechanical assembly, endplates, drive and recovery system"></a><figcaption>IRIS II MK1 assembly with the R4 boards</figcaption></figure>
+</section>
+<section id="electronics"><h2>Electronics and PCB revisions</h2>
+ <div class="split schematic"><div><p>In IRIS I, all the electronics were mounted directly to the can and wires were soldered for each separate communication and power lead. This was not a good design because the solder joints kept snapping off because the wires could move around too easily.</p></div><figure class=""><a class="zoom" href="sketch.webp" aria-label="Enlarge Pencil sketch of the wiring"><img loading="lazy" src="sketch.webp" alt="Pencil sketch of the wiring"></a><figcaption>My hand-drawn schematic for IRIS I</figcaption></figure></div>
+ <div class="split"><div><p>For IRIS II, we decided to make custom PCBs (Printed Circuit Boards) instead. These are better than the hand soldered connections because the connections on a PCB are much stronger because they have a lot less play and the traces carrying power and communication signals are directly built into the boards themselves.</p>
+<p>Originally I was using KiCad to make the PCBs, however we wanted to have a Fusion model to use for rendering. To do this I used AI (ChatGPT) to compile my rough schematics and make them into a final schematic. This schematic could then be used by AI to directly make the PCBs on Fusion 360. This new PCB turned out to be a lot better than my KiCad PCBs, so we decided to use the AI-made PCBs instead.</p></div><figure class=""><a class="zoom" href="boards.webp" aria-label="Enlarge IRIS II populated PCB stack"><img loading="lazy" src="boards.webp" alt="IRIS II populated PCB stack"></a><figcaption>IRIS II · R5 PCB stack</figcaption></figure></div>
+ <figure class="wide schematic-full"><a class="zoom" href="schematic.png" aria-label="Enlarge Schematic of the full IRIS II circuit"><img loading="lazy" src="schematic.png" alt="Schematic of the full IRIS II circuit"></a><figcaption>IRIS II · R5 system schematic</figcaption></figure>
+ <div class="triptych"><figure class=""><a class="zoom" href="top.png" aria-label="Enlarge Top PCB front and back"><img loading="lazy" src="top.png" alt="Top PCB front and back"></a><figcaption>Top PCB</figcaption></figure><figure class=""><a class="zoom" href="middle.png" aria-label="Enlarge Middle PCB front and back"><img loading="lazy" src="middle.png" alt="Middle PCB front and back"></a><figcaption>Middle PCB</figcaption></figure><figure class=""><a class="zoom" href="bottom.png" aria-label="Enlarge Bottom PCB front and back"><img loading="lazy" src="bottom.png" alt="Bottom PCB front and back"></a><figcaption>Bottom PCB</figcaption></figure></div>
+</section>
+<section id="station"><h2>Ground station and software</h2>
+ <p>The ground station's job is to display and save all the data being streamed from the satellite. My idea was to make a program which did both of these jobs simultaneously and used a GUI (Graphical User Interface) to display the information. To program this I used Unity, because Unity already had many inbuilt libraries which would help me with this.</p>
+<p>In order to transmit data between the ground station and the satellite, I decided to use CRC-16bit checksum to check if the packets sent had any corrupted data.</p>
+<p>The ground station was one of the things that worked as expected in IRIS I, and was already really developed; so, we are using the same software for IRIS II. The only major change for IRIS II is that we are also now creating a dedicated ground station using a Raspberry Pi and portable screen instead of running it off my laptop.</p>
+ <figure class="wide"><a class="zoom" href="ground.webp" aria-label="Enlarge Unity ground station with four numbered controls"><img loading="lazy" src="ground.webp" alt="Unity ground station with four numbered controls"></a><figcaption>The ground station interface in Unity</figcaption></figure>
+ <p>Above is the GUI for our ground station; in real time it displays the data being measured in the Can at all times (1): location, rotation, acceleration, air data, and internal states – what the can is autonomously doing, i.e. releasing the wheels or driving back.</p>
+<p>Additional features of the GUI is a section to save the data live to a CSV file (2), so that it can later be analysed. There are also controls to send commands to the Can (3), in case we need to intervene whilst the Can is on its mission.</p>
+<p>In the middle of the GUI there is a model of the rocket (4) (and later the Can), which moves in relation to the real motion of the Can, this gives us a visual representation of everything that is happening to the Can, and also traces the path the Can takes.</p>
+</section>
+<section id="lessons"><h2>What I learnt</h2><p>The biggest thing I learned from CanSat is that the more complicated you make something and the more systems you add to it, the more likely that it breaks. As demonstrated in IRIS I in which the systems to bring our satellite back to home base required so many extra components and time to design it that we didn't have enough time to properly make the electronics (causing them to break) and the mechanism itself caused other parts of the satellite to break, such as the parachute which had to be attached in an awkward way due to the wheel mechanism being in the way, ultimately causing the parachute to break.</p>
+<blockquote>“Good design is as little design as possible.”<cite>Dieter Rams</cite></blockquote>
+</section>
+<section id="team"><h2>Team roles</h2>
+ <table><thead><tr><th>Responsibility</th><th>IRIS I</th><th>IRIS II</th></tr></thead><tbody><tr><th scope="row">Electronics design, ground station design and programming</th><td>Viktor M</td><td>Viktor M</td></tr>
+<tr><th scope="row">Mechanical design</th><td>Henry M</td><td>Henry M</td></tr>
+<tr><th scope="row">Satellite software and autonomous recovery</th><td>Gray O’D</td><td>Gray O’D</td></tr>
+<tr><th scope="row">Parachute design and outreach</th><td>Charlie S</td><td>Elijah G</td></tr></tbody></table>
+ <h2>Acknowledgements</h2><p>I would also like to mention my teacher Mr. Edwards who helped throughout the design process</p>
+ <p>We also used AI to help clean up the mechanical design.</p>
+ <details><summary>Arduino libraries and references</summary>
+ <p>Adafruit Unified Sensor, Adafruit BME680, Adafruit MPU6050, TinyGPS++, Wire, SPI, SoftwareSerial, NeoSWSerial and Servo.</p>
+ <table><thead><tr><th>IRIS I resources</th><th>Links</th></tr></thead><tbody><tr><th scope="row">Code examples</th><td><a href="https://gist.github.com/tijnkooijmans/10981093">CRC-16 checksum by Tijn Kooijmans</a> · <a href="https://forum.arduino.cc/t/simplest-test-code-for-mpu6050/1250345/2">MPU6050 test code</a> · <a href="https://wiki.dfrobot.com/_SKU_SEN0617_BME688_Environmental_Sensor#Sample%20code">BME688 sample code</a></td></tr>
+<tr><th scope="row">Ground station</th><td><a href="https://www.homeandlearn.co.uk/games-programming/unity-speedometer.html">Unity speedometer tutorial</a></td></tr>
+<tr><th scope="row">Datasheets and documentation</th><td><a href="https://docs.arduino.cc/hardware/nano/">Arduino Nano</a> · <a href="https://drive.google.com/file/d/1O-AHEbAkBs3esJPeJyqHeim9IiyRS4EB/view">BBB Red ESC</a> · <a href="https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bme688-ds000.pdf">BME688</a> · <a href="https://www.mouser.com/datasheet/2/737/mpu6050_6_dof_accelerometer_and_gyro-2489019.pdf">MPU6050</a></td></tr>
+<tr><th scope="row">CAD models</th><td><a href="https://shop.bristolbotbuilders.com/product/redesc/">Red ESC</a> · <a href="https://grabcad.com/library/xl6009-dc-dc-boost-buck-1">XL6009 converter</a> · <a href="https://grabcad.com/library/arduino-nano--1">Arduino Nano</a> · <a href="https://grabcad.com/library/mpu6050-8">MPU6050</a> · <a href="https://grabcad.com/library/generic-li-ion-18650-cell-1">18650 cell</a></td></tr></tbody></table></details>
+</section>
+</article>
+<dialog aria-label="Enlarged project image"><form method="dialog"><button autofocus aria-label="Close image">×</button></form><img alt=""></dialog>
+</main>
+<footer class="wrap"><span>Viktor &nbsp; / &nbsp; Engineering portfolio</span><a href="#top">Back to top ↑</a></footer>
+</body>
+</html>
