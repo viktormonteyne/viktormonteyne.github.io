@@ -22,16 +22,11 @@ button,select,summary{cursor:pointer}
 .bar nav a[aria-current]:after{content:"";position:absolute;inset:auto 0 -1px;height:3px;background:var(--blue)}
 .skip,.sr{clip-path:inset(50%);width:1px;height:1px;position:absolute;overflow:hidden}
 .skip:focus{position:fixed;clip-path:none;inset:6px auto auto 6px;z-index:40;background:white;padding:12px;width:auto;height:auto}
-.intro{display:grid;grid-template-columns:1.25fr 1fr;align-items:center;gap:3.5%;margin:clamp(30px,3.6vw,55px) auto 42px}
-.eyebrow{color:var(--blue);font:600 12px/1.45 Consolas,"SFMono-Regular","Liberation Mono",monospace;text-transform:uppercase;letter-spacing:.12em;display:flex;align-items:center;gap:11px}
-.eyebrow:before{content:"";width:29px;height:2px;background:currentColor}
+.intro{margin:clamp(30px,3.6vw,55px) auto 42px}
 h1,h2,h3{line-height:1.13;letter-spacing:-.045em;font-weight:700}
 h1{font-size:clamp(44px,5.7vw,76px);letter-spacing:-.061em;margin:12px 0 19px}
 h1 span{color:var(--blue)}
-.about p:not(.eyebrow){font-size:clamp(16px,1.42vw,18px);line-height:1.52;max-width:57ch;color:var(--text);margin-top:10px}
-.blueprint{display:grid;place-items:center;position:relative;align-self:stretch;isolation:isolate}
-.blueprint:before{content:"";position:absolute;inset:-6% -5%;background:radial-gradient(#a8bce3 .83px,transparent 1px) center/17px 17px;mask-image:radial-gradient(ellipse,#000 15%,#000a 53%,transparent 75%);z-index:-1}
-.blueprint img{width:100%;max-height:385px}
+.about p{font-size:clamp(16px,1.42vw,18px);line-height:1.52;max-width:96ch;text-wrap:pretty;color:var(--text);margin-top:10px}
 h2{font-size:clamp(25px,2.3vw,32px)}
 .projects h2{display:flex;align-items:center;gap:22px;font-size:clamp(24px,2.05vw,28px);margin:0 0 21px}
 .projects h2:after{content:"";height:1px;background:var(--line);flex:1}
@@ -114,15 +109,13 @@ html:has(dialog[open]){overflow:hidden}
 .status,.sheet .count{padding:22px;color:var(--muted);text-align:center;font-size:15px}
 .sheet .count{display:grid;place-items:center;height:100%}
 @media(max-width:850px){
-.wrap{width:90%}.intro{grid-template-columns:1.4fr 1fr;gap:8px}.blueprint:before{inset:3% -5%}.grid{gap:16px}.cover{aspect-ratio:1.7}
+.wrap{width:90%}.grid{gap:16px}.cover{aspect-ratio:1.7}
 .split.launch{align-items:start}.launch figure{position:sticky;top:90px}
 .tools h2{font-size:19px}.credits tbody th{width:28%}
 }
 @media(max-width:690px){
 :root{--header:59px}
-.bar nav{font-size:14px;gap:17px}.brand{font-size:20px;gap:6px}.brand img{width:26px}.intro{display:block;margin:33px auto 24px}
-.eyebrow{font-size:11px}.intro h1{font-size:clamp(41px,10.8vw,58px);margin:10px 0 16px}.about p:not(.eyebrow){font-size:16px;line-height:1.48}
-.blueprint{margin:18px auto 0;max-width:370px}.blueprint img{height:200px}.blueprint:before{inset:-5%}
+.bar nav{font-size:14px;gap:17px}.brand{font-size:20px;gap:6px}.intro{margin:33px auto 24px}
 .grid,.split,.split.launch,.triptych{grid-template-columns:1fr}.cover{aspect-ratio:2.03}.project-name{padding:15px 18px}.project h3{font-size:22px}
 footer{font-size:12px;margin-top:38px}
 article{font-size:16px;line-height:1.56}.pagehead{margin-top:30px}.jump{gap:8px 17px}.build{grid-template-columns:1fr 1fr;gap:14px}
