@@ -22,27 +22,8 @@ button,select,summary{cursor:pointer}
 .bar nav a[aria-current]:after{content:"";position:absolute;inset:auto 0 -1px;height:3px;background:var(--blue)}
 .skip,.sr{clip-path:inset(50%);width:1px;height:1px;position:absolute;overflow:hidden}
 .skip:focus{position:fixed;clip-path:none;inset:6px auto auto 6px;z-index:40;background:white;padding:12px;width:auto;height:auto}
-.intro{margin:clamp(30px,3.6vw,55px) auto 42px}
 h1,h2,h3{line-height:1.13;letter-spacing:-.045em;font-weight:700}
 h1{font-size:clamp(44px,5.7vw,76px);letter-spacing:-.061em;margin:12px 0 19px}
-h1 span{color:var(--blue)}
-.about p{font-size:clamp(16px,1.42vw,18px);line-height:1.52;max-width:96ch;text-wrap:pretty;color:var(--text);margin-top:10px}
-h2{font-size:clamp(25px,2.3vw,32px)}
-.projects h2{display:flex;align-items:center;gap:22px;font-size:clamp(24px,2.05vw,28px);margin:0 0 21px}
-.projects h2:after{content:"";height:1px;background:var(--line);flex:1}
-.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:26px}
-.project{display:block;border-radius:14px;border:1px solid var(--line);overflow:hidden;background:white;box-shadow:0 3px 8px #1e304006;transition:border-color .2s,box-shadow .2s}
-.cover{aspect-ratio:2.22;overflow:hidden;background:#e6e9ee}
-.cover img{width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
-.project:first-child img{object-position:50% 40%}
-.project:last-child img{object-position:50% 49%}
-.project-name{padding:17px 21px 19px}
-.project-name p{font-size:15px;color:var(--muted);margin-top:5px}
-.project h3{font-size:24px;letter-spacing:-.035em}
-.go{color:var(--blue);transition:transform .2s}
-.project:hover{box-shadow:0 8px 20px #18335610;border-color:#b4c2e7}
-.project:hover img{transform:scale(1.035)}
-.project:hover .go{transform:translate(2px,-2px)}
 footer{margin-top:64px;border-top:1px solid var(--line);min-height:85px;color:var(--muted);font-size:14px}
 footer a{font-weight:600}
 article{max-width:1010px;margin:0 auto;font-size:17px;line-height:1.65;color:var(--text)}
@@ -52,38 +33,11 @@ article h1{font-size:clamp(44px,5vw,64px);margin:12px 0}
 .lead{font-size:clamp(18px,1.65vw,21px);line-height:1.45}
 article h2{margin:34px 0 15px}
 article p+p{margin-top:15px}
-.jump{display:flex;gap:10px 25px;flex-wrap:wrap;font-size:15px;font-weight:600;margin:24px 0 0;color:#274eb8}
-.jump a:hover{text-decoration:underline}
-.story section{margin-top:35px;border-top:1px solid var(--line);padding-top:37px}
-.story section h2:first-child{margin-top:0}
-.story section>p{max-width:82ch}
-.story ol{padding-left:1.3em}
-.story li{padding:2px 0 5px 4px}
-.story li::marker{font-weight:650;color:var(--blue)}
-.split,.triptych,.build{display:grid;align-items:center;gap:clamp(20px,4.4vw,65px);grid-template-columns:1.26fr 1fr}
-.split+.split{margin-top:34px}
-.split.launch{grid-template-columns:1fr minmax(245px,32%)}
-.launch video{width:100%;border-radius:10px;background:#202938}
-figure{min-width:0}
-figure img{width:100%;border-radius:9px}
-figcaption{text-align:center;color:var(--muted);font-size:14px;margin-top:8px;line-height:1.4}
-.zoom{display:block;cursor:zoom-in}
-.zoom img{border:1px solid var(--line)}
-.build{margin-top:38px;grid-template-columns:2.25fr 1fr;gap:24px}
-.build figure:first-child{grid-row:1/3}
-.build img{object-fit:contain}
-.build figure:nth-child(2) img{max-height:360px}
-.build figure:last-child img{max-height:280px}
-.schematic{grid-template-columns:1.25fr .75fr}
-.schematic img,.schematic-full img{max-height:405px;object-fit:contain}
-.wide,.triptych{margin:32px 0 14px}
-.triptych{grid-template-columns:repeat(3,1fr);gap:12px}
 table{border-collapse:separate;border-spacing:0;width:100%;border-radius:10px;overflow:hidden;border:1px solid var(--line);font-size:16px;line-height:1.5;margin:17px 0 24px;text-align:left}
 th,td{padding:12px 18px;vertical-align:top}
 th{font-weight:600}
 thead{background:var(--soft)}
 tbody :is(td,th){border-top:1px solid var(--line)}
-.story tbody th{width:34%}
 .credits tbody th{width:22%}
 .credits h2,.tools h2,#team h2{font-size:24px}
 blockquote{font-size:clamp(20px,2vw,25px);font-weight:500;letter-spacing:-.028em;padding:8px 0 8px 24px;margin:26px 0;border-left:3px solid var(--blue)}
@@ -109,22 +63,72 @@ html:has(dialog[open]){overflow:hidden}
 .status,.sheet .count{padding:22px;color:var(--muted);text-align:center;font-size:15px}
 .sheet .count{display:grid;place-items:center;height:100%}
 @media(max-width:850px){
-.wrap{width:90%}.grid{gap:16px}.cover{aspect-ratio:1.7}
-.split.launch{align-items:start}.launch figure{position:sticky;top:90px}
+.wrap{width:90%}
 .tools h2{font-size:19px}.credits tbody th{width:28%}
 }
 @media(max-width:690px){
 :root{--header:59px}
-.bar nav{font-size:14px;gap:17px}.brand{font-size:20px;gap:6px}.intro{margin:33px auto 24px}
-.grid,.split,.split.launch,.triptych{grid-template-columns:1fr}.cover{aspect-ratio:2.03}.project-name{padding:15px 18px}.project h3{font-size:22px}
+.bar nav{font-size:14px;gap:17px}.brand{font-size:20px;gap:6px}
 footer{font-size:12px;margin-top:38px}
-article{font-size:16px;line-height:1.56}.pagehead{margin-top:30px}.jump{gap:8px 17px}.build{grid-template-columns:1fr 1fr;gap:14px}
-.build figure:first-child{grid-row:auto;grid-column:1/-1}.build figure:not(:first-child) img{height:50vw;object-fit:cover}
-.schematic img{max-height:330px}.launch figure{position:static;max-width:280px;margin:auto}.story section{margin-top:24px;padding-top:25px}
-th,td{padding:9px 8px;overflow-wrap:anywhere}table{font-size:14px}.credits h2,.tools h2,#team h2{font-size:21px}
+article{font-size:16px;line-height:1.56}.pagehead{margin-top:30px}th,td{padding:9px 8px;overflow-wrap:anywhere}table{font-size:14px}.credits h2,.tools h2,#team h2{font-size:21px}
 #team table{font-size:13px}#team tbody th{width:40%}
 .tools{gap:5px 12px;flex-wrap:wrap;padding:9px 0}.tools h2{font-size:18px}.openpdf{font-size:14px}.controls{order:3;flex-basis:100%;justify-content:space-between}.tools select{flex:1;min-width:0}
 #pages{margin:0 -4vw;padding:6px;gap:10px}#pages .sheet{scroll-margin-top:90px}
 }
 @media(max-width:359px){.brand{font-size:17px}.bar nav{gap:11px}.tools h2{font-size:16px}.tools label{font-size:13px}.tools input{width:55px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* Keep the layout and media widths defined in the original Markdown. */
+.source {
+  max-width: 1010px;
+  margin: clamp(28px, 4vw, 54px) auto 64px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.source h1, .source h2 {
+  padding-bottom: .32em;
+  border-bottom: 1px solid var(--line);
+  margin: 1.1em 0 16px;
+  letter-spacing: -.035em;
+}
+.source h1 {font-size: clamp(30px, 3.7vw, 44px); margin-top: 0}
+.source h2 {font-size: clamp(23px, 2.4vw, 29px)}
+.source h3, .source h4 {color:var(--ink);margin: 1.4em 0 16px; letter-spacing: -.02em}
+.source h3 {font-size: 1.25em}
+.source h4 {font-size: 1.05em}
+.source p, .source ul, .source table {margin: 0 0 16px}
+.source ul {padding-left: 2em}
+.source li + li {margin-top: .25em}
+.source a {color: #164eb3; text-decoration-thickness: 1px; text-underline-offset: 3px}
+.source a:hover {color:#123583}
+.source table {
+  border-collapse: collapse;
+  border-radius: 0;
+  font-size: 1em;
+  width: auto;
+  max-width: 100%;
+}
+.source table:has(img) {width: 100%;table-layout: fixed}
+.source th, .source td {border: 1px solid #cfd8e2; padding: 6px 13px; vertical-align: middle}
+.source th {text-align: center; background: var(--soft)}
+.source th[align=left] {text-align: left}
+.source tr:nth-child(even) {background: #f6f8fa}
+.source td > :last-child {margin-bottom: 0}
+.source .zoom {display: inline; cursor: zoom-in; text-decoration: none}
+.source img, .source video {display: inline-block; vertical-align: middle; height: auto; max-width: 100%}
+.source video {aspect-ratio: 9 / 16; width: 100%; background: #101b32}
+.source [align=center]:has(img) {font-size: 0; text-align: center}
+.source .zoom + .zoom {margin-left: 4px}
+.source :is(img,video):focus-visible {outline: 2px solid var(--blue)}
+@media (max-width: 780px) {
+  .source th, .source td {padding: 6px 7px}
+  .source table {font-size: 15px}
+  .source .zoom + .zoom {margin-left: 2px}
+}
+@media (max-width: 520px) {
+  main.wrap:has(.source) {width: 94%}
+  .source table {font-size: 14px; line-height: 1.45}
+  .source :is(th,td) {padding: 6px 5px}
+  .source .zoom + .zoom {margin-left: 1px}
+  .source video {min-width: 0}
+}
