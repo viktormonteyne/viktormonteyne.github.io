@@ -5,14 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#fcfcfb">
   <title>CanSat · IRIS I and II · Viktor</title>
-  <link href="style.css?v=4" rel="stylesheet">
+  <link href="style.css?v=5" rel="stylesheet">
   <script src="gallery.js" defer></script>
 </head>
 <body id="top">
 <a class="skip" href="#main">Skip to content</a>
 <header class="mast"><div class="wrap bar">
  <a href="./" class="brand" aria-label="Viktor’s profile">Viktor</a>
- <nav aria-label="Portfolio"><a href="./">Profile</a><a href="cansat.html" aria-current="page">CanSat</a><a href="vex.html">VEX</a></nav>
+ <nav aria-label="Portfolio"><a href="./">Profile</a><a href="cansat.html" aria-current="page">CanSat</a><a href="vex.html">VEX</a><a href="mhd-boat.html">MHD boat</a></nav>
 </div></header>
 <main id="main" class="wrap">
 <article class="source cansat">
@@ -61,7 +61,7 @@ As a team we have to layout our mission objectives and then our satellite gets l
 </p>
 
 <p>This is a link to our CDR (Critical Design Review), detailing everything we did with IRIS I:
-<a href="https://github.com/user-attachments/files/36516446/IRIS.-.CanSat.-.design.review.-.CDR.final.copy.docx">IRIS - CanSat - design review - CDR (final) copy.docx</a></p>
+<a href="iris-cdr.docx" download="IRIS - CanSat - design review - CDR (final) copy.docx">IRIS - CanSat - design review - CDR (final) copy.docx</a></p>
 <h2 id="what-changed-for-iris-ii">What changed for IRIS II</h2>
 <p>IRIS II is the current revision of the satellite that my team and I are working on, in which we are improving on every aspect that failed in our previous satellite.</p>
 <table>
@@ -85,7 +85,7 @@ As a team we have to layout our mission objectives and then our satellite gets l
 </tr>
 </tbody></table>
 <p>This is a link to our PDR (Preliminary Design Review), detailing everything we are currently doing with IRIS II:
-<a href="https://github.com/user-attachments/files/36519669/PDR.pdf">PDR.pdf</a></p>
+<a href="iris-pdr.pdf" download="PDR.pdf">PDR.pdf</a></p>
 <h2 id="electronics-and-pcb-revisions">Electronics and PCB revisions</h2>
 <table>
   <tr>
@@ -108,6 +108,12 @@ As a team we have to layout our mission objectives and then our satellite gets l
   </tr>
 </table>
 
+<section class="boards" aria-labelledby="my-kicad-layouts">
+<h3 id="my-kicad-layouts">My KiCad layouts</h3>
+<figure><figcaption>CanSat_PCB</figcaption><a class="zoom main-board" href="iris-kicad-1.png"><img src="iris-kicad-1.png" alt="Original KiCad layout of all three boards" width="2272" height="867" loading="lazy"></a></figure>
+<div class="row"><figure><figcaption>CanSat_PCB_2</figcaption><div class="pair"><a class="zoom" href="iris-kicad-2-pi.png"><img src="iris-kicad-2-pi.png" alt="Raspberry Pi board, revision 2" width="1122" height="1239" loading="lazy"></a><a class="zoom" href="iris-kicad-2-receiver.png"><img src="iris-kicad-2-receiver.png" alt="Receiver board, revision 2" width="1122" height="1239" loading="lazy"></a></div></figure>
+<figure><figcaption>CanSat_PCB_3</figcaption><div class="pair"><a class="zoom" href="iris-kicad-3-pi.png"><img src="iris-kicad-3-pi.png" alt="Raspberry Pi board, revision 3" width="1122" height="1239" loading="lazy"></a><a class="zoom" href="iris-kicad-3-receiver.png"><img src="iris-kicad-3-receiver.png" alt="Receiver board, revision 3" width="1122" height="1239" loading="lazy"></a></div></figure></div>
+</section>
 <p>Here are the images of the schematics chatGPT made, as well as the PCBs:</p>
 <p align="center">
   <a class="zoom" href="schematic.png"><img src="schematic.png" alt="IRIS II R5 circuit schematic" width="100%" /></a>
@@ -185,7 +191,6 @@ As a team we have to layout our mission objectives and then our satellite gets l
 </tbody></table>
 <p>I would also like to mention my teacher Mr. Edwards who helped throughout the design process</p>
 <h3 id="project-files">Project files</h3>
-<p>You’ll need access to our private <a href="https://github.com/viktoroshki/CanSat">CanSat repository</a> to open the IRIS II design files, Arduino sketches and ground station build.</p>
 <table>
 <thead>
 <tr>
@@ -195,35 +200,35 @@ As a team we have to layout our mission objectives and then our satellite gets l
 </thead>
 <tbody><tr>
 <td>IRIS I</td>
-<td><a href="https://github.com/user-attachments/files/36516446/IRIS.-.CanSat.-.design.review.-.CDR.final.copy.docx">Critical Design Review (Word)</a></td>
+<td><a href="iris-cdr.docx" download="IRIS - CanSat - design review - CDR (final) copy.docx">Critical Design Review (Word)</a></td>
 </tr>
 <tr>
 <td>IRIS II</td>
-<td><a href="https://github.com/viktoroshki/CanSat/blob/main/Design%20Reviews/PDR.pdf">Preliminary Design Review (PDF)</a> · <a href="https://github.com/viktoroshki/CanSat/blob/main/Design%20Reviews/Project_Gantt_Chart.xlsx">Project schedule</a></td>
+<td><a href="iris-pdr.pdf" download="PDR.pdf">Preliminary Design Review (PDF)</a> · <a href="iris-schedule.xlsx" download="Project_Gantt_Chart.xlsx">Project schedule</a></td>
 </tr>
 <tr>
 <td>IRIS II MK1 mechanical design</td>
-<td><a href="https://github.com/viktoroshki/CanSat/blob/main/IRIS%20II%20-%20MK1%20-%20full%20assembly%20-%2017-12-26/IRIS%20II%20MK1/IRIS%20II%20MK1%20-%20final%20assembly.f3z">Fusion assembly</a> · <a href="https://github.com/viktoroshki/CanSat/blob/main/IRIS%20II%20-%20MK1%20-%20full%20assembly%20-%2017-12-26/IRIS%20II%20MK1/IRIS%20II%20MK1%20-%20final%20assembly.step">STEP model</a> · <a href="https://github.com/viktoroshki/CanSat/blob/main/IRIS%20II%20-%20MK1%20-%20full%20assembly%20-%2017-12-26/IRIS%20II%20MK1/MK1%20component%20BOM.xlsx">Bill of materials</a></td>
+<td><a href="iris-mk1-assembly.f3z" download="IRIS II MK1 - final assembly.f3z">Fusion assembly</a> · <a href="iris-mk1-step.zip" download="iris-mk1-step.zip">STEP model</a> · <a href="iris-bom.xlsx" download="MK1 component BOM.xlsx">Bill of materials</a></td>
 </tr>
 <tr>
 <td>MK1 assembly</td>
-<td><a href="https://github.com/viktoroshki/CanSat/blob/main/IRIS%20II%20-%20MK1%20-%20full%20assembly%20-%2017-12-26/IRIS%20II%20MK1/Views%20and%20assembly%20guide/MK1%20hardware%20and%20assembly%20guide.pdf">Hardware and assembly guide</a> · <a href="https://github.com/viktoroshki/CanSat/blob/main/IRIS%20II%20-%20MK1%20-%20full%20assembly%20-%2017-12-26/IRIS%20II%20MK1/Views%20and%20assembly%20guide/MK1%20exploded%20view.png">Exploded view</a> · <a href="https://github.com/viktoroshki/CanSat/blob/main/IRIS%20II%20-%20MK1%20-%20full%20assembly%20-%2017-12-26/IRIS%20II%20MK1/Views%20and%20assembly%20guide/MK1%20assembly%20process.mp4">Assembly animation</a> · <a href="https://github.com/viktoroshki/CanSat/blob/main/IRIS%20II%20-%20MK1%20-%20full%20assembly%20-%2017-12-26/IRIS%20II%20MK1/Views%20and%20assembly%20guide/MK1%20release.mp4">Release animation</a></td>
+<td><a href="iris-mk1-guide.pdf" download="MK1 hardware and assembly guide.pdf">Hardware and assembly guide</a> · <a href="iris-assembly.png" download="MK1 exploded view.png">Exploded view</a> · <a href="iris-assembly-process.mp4" download="MK1 assembly process.mp4">Assembly animation</a> · <a href="iris-release.mp4" download="MK1 release.mp4">Release animation</a></td>
 </tr>
 <tr>
 <td>IRIS II PCB R4</td>
-<td><a href="https://github.com/viktoroshki/CanSat/blob/main/IRIS%20II%20-%20MK1%20-%20full%20assembly%20-%2017-12-26/IRIS%20PCB%20R4/Iris%20R4%20-%20complete%20system%20schematic.pdf">System schematic</a> · <a href="https://github.com/viktoroshki/CanSat/blob/main/IRIS%20II%20-%20MK1%20-%20full%20assembly%20-%2017-12-26/IRIS%20PCB%20R4/Iris%20R4%20Wired%20schematics.pdf">Wiring diagram</a> · <a href="https://github.com/viktoroshki/CanSat/tree/main/IRIS%20II%20-%20MK1%20-%20full%20assembly%20-%2017-12-26/IRIS%20PCB%20R4/Fusion%20Electronics">Fusion Electronics files</a> · <a href="https://github.com/viktoroshki/CanSat/blob/main/IRIS%20II%20-%20MK1%20-%20full%20assembly%20-%2017-12-26/IRIS%20PCB%20R4/Iris%20R4%20Complete%20stack.f3z">PCB stack</a></td>
+<td><a href="iris-system.pdf" download="Iris R4 - complete system schematic.pdf">System schematic</a> · <a href="iris-wiring.pdf" download="Iris R4 Wired schematics.pdf">Wiring diagram</a> · <a href="iris-fusion-electronics.zip" download="iris-fusion-electronics.zip">Fusion Electronics files</a> · <a href="iris-pcb-stack.f3z" download="Iris R4 Complete stack.f3z">PCB stack</a></td>
 </tr>
 <tr>
 <td>IRIS II PCB revisions</td>
-<td><a href="https://github.com/viktoroshki/CanSat/tree/main/PCB/Iris%20PCB%20Rebuild">Earlier designs</a> · <a href="#electronics-and-pcb-revisions">R5 schematic and board images</a></td>
+<td><a href="iris-kicad.zip" download="iris-kicad.zip">KiCad files (ZIP)</a> · <a href="iris-earlier-designs.zip" download="iris-earlier-designs.zip">Earlier designs</a> · <a href="#electronics-and-pcb-revisions">R5 schematic and board images</a></td>
 </tr>
 <tr>
 <td>Satellite software</td>
-<td><a href="https://github.com/viktoroshki/CanSat/tree/main/CanSat%20-%20arduino%20code">Arduino sketches</a> · <a href="https://github.com/viktoroshki/CanSat/blob/main/CanSat%20-%20arduino%20code/simulation-code/simulation-code.ino">Simulation code</a></td>
+<td><a href="iris-arduino.zip" download="iris-arduino.zip">Arduino sketches</a> · <a href="simulation-code.ino" download="simulation-code.ino">Simulation code</a></td>
 </tr>
 <tr>
 <td>Ground station</td>
-<td><a href="#ground-station-and-software">Screenshots</a> · <a href="https://github.com/viktoroshki/CanSat/blob/main/CanSat%20-%20ground%20station%20build/Build%20v6.zip">Build v6 (ZIP)</a></td>
+<td><a href="#ground-station-and-software">Screenshots</a> · <a href="iris-ground-station-v6.zip" download="Build v6.zip">Build v6 (ZIP)</a></td>
 </tr>
 </tbody></table>
 <h3 id="libraries-and-references">Libraries and references</h3>

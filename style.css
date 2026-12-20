@@ -132,3 +132,59 @@ article{font-size:16px;line-height:1.56}.pagehead{margin-top:30px}th,td{padding:
   .source .zoom + .zoom {margin-left: 1px}
   .source video {min-width: 0}
 }
+
+/* Match the three media heights without cutting into either photo. */
+.mhd-channel {
+  display: grid;
+  grid-template-columns: 12fr 5fr 12fr;
+  gap: 10px;
+  margin: 22px 0;
+  align-items: center;
+}
+.mhd-channel > * { min-width: 0; }
+.source .mhd-channel .zoom, .source .mhd-channel img, .source.mhd video {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.source.mhd .mhd-ink { aspect-ratio: 400 / 720; }
+.source.mhd .mhd-test {
+  aspect-ratio: 658 / 720;
+  max-width: min(100%, 560px, 66vh);
+  margin: 20px auto;
+}
+@media (max-width: 840px) {
+  .mhd-channel {
+    --gap: 8px;
+    grid-template-columns: minmax(0, 6fr) minmax(0, 5fr);
+    grid-template-rows: auto auto;
+    gap: var(--gap);
+  }
+  .mhd-channel .mhd-ink {
+    grid-column: 2;
+    grid-row: 1 / 3;
+    width: 100%;
+  }
+}
+@media (max-width: 520px) {
+  .bar nav { gap: clamp(10px, 3.6vw, 17px); }
+  .bar nav a { padding-inline: 0; white-space: nowrap; }
+}
+@media (max-width: 365px) {
+  .bar nav {font-size: 13px; gap: 10px;}
+  .brand {font-size: 17px;}
+}
+
+
+.source .boards {margin: 20px 0 26px}
+.boards .row, .boards .pair {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.boards .pair {gap:1px;border-radius:8px;overflow:hidden;background:#435265}
+.boards .row {margin-top:18px}
+.boards figcaption {margin-bottom:6px;font-size:.93em;font-weight:600}
+.source .boards .zoom {display:block;margin:0;background:#172537}
+.source .boards img {width:100%;display:block}
+.boards .main-board {border-radius:8px;overflow:hidden}
+.boards .zoom:focus-visible {outline:3px solid #2c95ec;outline-offset:-3px}
+@media(max-width:680px) {
+  .boards .row {grid-template-columns:1fr}
+}
