@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fcfcfb">
+  <title>Boids · Viktor</title>
+  <link href="style.css?v=6" rel="stylesheet">
+  <script src="boids.js" defer></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast"><div class="wrap bar">
+ <a href="./?v=6" class="brand" aria-label="Viktor’s profile">Viktor</a>
+ <nav aria-label="Portfolio"><a href="./?v=6">Profile</a><a href="cansat.html?v=6">CanSat</a><a href="vex.html?v=6">VEX</a><a href="mhd-boat.html?v=6">MHD boat</a><a href="boids.html" aria-current="page">Boids</a></nav>
+</div></header>
+<main id="main" class="wrap">
+<article class="source boids">
+<h1 id="boids">Boids</h1>
+<p>(Page descriptions currently unfinished)</p>
+<p>Boids are algorithmic artificial flocking animals (such as birds and fish) that follow simple rules to imitate flocking behaviour.</p>
+<p>They follow 3 simple rules:<br>
+Seperation - don&#x27;t stay too close to nearby boids<br>
+Alignment  - go towards the same speed and direction as nearby boids<br>
+Cohesion   - steer towards the center of the boids</p>
+<h2 id="demo-and-source-code">Demo and source code</h2>
+<div class="playback" hidden>
+  <label for="speed">Speed</label>
+  <input id="speed" type="range" min="1" max="8" step="0.5" value="1">
+  <output id="rate" for="speed">1×</output>
+  <button id="reset-speed" type="button" aria-label="Reset speed to 1×">Reset</button>
+</div>
+<video id="simulation" controls muted playsinline preload="metadata" width="1280" height="640"
+       src="boids-simulation.mp4" poster="boids-poster.jpg" aria-label="Boids simulation">
+  <a href="boids-simulation.mp4">Boids simulation</a>
+</video>
+<h2 id="references-and-credits">References and credits</h2>
+</article>
+</main>
+</body>
+</html>
