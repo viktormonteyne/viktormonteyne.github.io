@@ -17,12 +17,20 @@
 <main id="main" class="wrap">
 <article class="source boids">
 <h1 id="boids">Boids</h1>
-<p>(Page descriptions currently unfinished)</p>
-<p>Boids are algorithmic artificial flocking animals (such as birds and fish) that follow simple rules to imitate flocking behaviour.</p>
-<p>They follow 3 simple rules:<br>
-Seperation - don&#x27;t stay too close to nearby boids<br>
-Alignment  - go towards the same speed and direction as nearby boids<br>
-Cohesion   - steer towards the center of the boids</p>
+<p>Boids are algorithmic artificial flocking animals (kind of like digital birds or fish) that follow simple rules to imitate flocking behaviour.</p>
+<p>They follow 3 simple rules:</p>
+<ul>
+<li>Seperation - don&#39;t stay too close to nearby boids</li>
+<li>Alignment  - go towards the same speed and direction as nearby boids</li>
+<li>Cohesion   - steer towards the average position of nearby boids</li>
+</ul>
+<p>Through these simple rules flock-like behavior emerges.</p>
+<p>In my program I made a compute shader (a program that runs on the GPU) to calculate all the new speeds, directions and positions of the Boids because through using the GPU I was able to calculate everything in parallel making it much faster, so I can simulate thousands of boids.</p>
+<p>There are still two problems with the simulation I have created:</p>
+<ul>
+<li>Boids do not steer around walls or objects. Currently when a Boid reaches the edge of a predefined cube it teleports to the other side; however, I could add raycasting, which would allow the Boids to detect nearby objects and steer away from them.</li>
+<li>The program could still be more efficient. Currently every Boid checks all other Boids to see if they are in viewing distance. However, as the number of Boids in the simulation increases, the number of checks increases even faster. Doubling the number of Boids, quadruples the number of checks that need to be made. So, I could use spatial hashing, which is a technique that devides the space into smaller regions, allowing Boids to only check nearby Boids.</li>
+</ul>
 <h2 id="demo-and-source-code">Demo and source code</h2>
 <div class="playback" hidden>
   <label for="speed">Speed</label>
@@ -34,7 +42,10 @@ Cohesion   - steer towards the center of the boids</p>
        src="boids-simulation.mp4" poster="boids-poster.jpg" aria-label="Boids simulation">
   <a href="boids-simulation.mp4">Boids simulation</a>
 </video>
-<h2 id="references-and-credits">References and credits</h2>
+<p>Link to github repository with all my source code: <a href="https://github.com/viktormonteyne/Boids">https://github.com/viktormonteyne/Boids</a></p>
+<h2 id="references">References</h2>
+<p>Boids pseudocode: <a href="https://vergenet.net/~conrad/boids/pseudocode.html">https://vergenet.net/~conrad/boids/pseudocode.html</a></p>
+<p>More info: <a href="https://cs.stanford.edu/people/eroberts/courses/soco/projects/2008-09/modeling-natural-systems/boids.html#:~:text=Boids%20is%20an%20artificial%20life,behavior%20of%20flocks%20of%20birds">https://cs.stanford.edu/people/eroberts/courses/soco/projects/2008-09/modeling-natural-systems/boids.html#:~:text=Boids%20is%20an%20artificial%20life,behavior%20of%20flocks%20of%20birds</a></p>
 </article>
 </main>
 </body>
