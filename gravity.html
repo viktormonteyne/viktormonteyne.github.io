@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fcfcfb">
+  <title>Gravity particle simulation · Viktor</title>
+  <link href="style.css?v=7" rel="stylesheet">
+  <script src="boids.js" defer></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast"><div class="wrap bar">
+ <a href="./?v=7" class="brand" aria-label="Viktor’s profile">Viktor</a>
+ <nav aria-label="Portfolio"><a href="./?v=7">Profile</a><a href="cansat.html?v=7">CanSat</a><a href="vex.html?v=7">VEX</a><a href="mhd-boat.html?v=7">MHD boat</a><a href="boids.html?v=7">Boids</a><a href="gravity.html" aria-current="page">Gravity</a></nav>
+</div></header>
+<main id="main" class="wrap">
+<article class="source gravity">
+<h1 id="gravity-particle-simulation">Gravity particle simulation</h1>
+<p>This project was the first particle simulation I ever coded, and its goal was to code particle interactions through gravitational attraction.</p>
+<p>To do this I used Newton&#39;s equation for gravity:
+<span class="gravity-equation"><em>F</em> = <em>G</em> (<em>m</em><sub>1</sub> × <em>m</em><sub>2</sub>) / <em>r</em><sup>2</sup></span></p>
+<p>I also made the assumption that if 2 particles touched their masses would just combine and no mass is lost during collisions.
+I also represented particles as spheres as this would make the collision detection a lot easier.</p>
+<h2 id="version-1">Version 1</h2>
+<p>In version one I tried implementing a form of continuous collision detection where it would calculate whether two particles would collide in between frames to prevent fast moving particles which should collide with each other from skipping over each other in between simulation steps.
+However there was a bug in the code which I haven&#39;t been able to find yet which causes particles to combine when they shouldn&#39;t and when there are a large number of particles it causes them to &quot;blow up&quot;.
+Also in this version, when particles hit a predefined edge, they would &quot;bounce back&quot; to prevent them from going really far away.</p>
+<h2 id="version-2">Version 2</h2>
+<p>In version two of the code, I decided to use a simpler collision detection where it would check whether two particles were overlapping every simulation step. This does mean that particles moving very fast may not be detected as colliding, however it worked without breaking down.
+I also made the boundary move with the center of mass of the system and made particles reaching the boundary disapear, as this was much more realistic.</p>
+<h2 id="future-improvements">Future improvements</h2>
+<p>In the future I want to get the continuous collision detection to work and add extra features such as collisions with enough energy causes them to break up into many smaller pieces. I also want to make the simulation faster by using the GPU to parallel process calculations (which I then did in the Boid project) and implementing algorithms such as the Barnes-Hut algorithm to make the program more efficient.</p>
+<h2 id="demo-and-source-code">Demo and source code</h2>
+<div class="playback" hidden>
+  <label for="speed">Speed</label>
+  <input id="speed" type="range" min="1" max="8" step="0.5" value="1">
+  <output id="rate" for="speed">1×</output>
+  <button id="reset-speed" type="button" aria-label="Reset speed to 1×">Reset</button>
+</div>
+<video id="simulation" controls muted playsinline preload="metadata" width="1280" height="720"
+       src="gravity-simulation.mp4" poster="gravity-poster.jpg" aria-label="Gravity particle simulation">
+  <a href="gravity-simulation.mp4">Gravity particle simulation</a>
+</video>
+<p>This is a link to my source code: <a href="https://github.com/viktormonteyne/particle-sim-GRAVITY">https://github.com/viktormonteyne/particle-sim-GRAVITY</a></p>
+</article>
+</main>
+</body>
+</html>
