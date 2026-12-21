@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fcfcfb">
+  <title>Tank-quadcopter · Viktor Monteyne</title>
+  <meta name="description" content="My friends and I wanted to build a drone that could land and drive away.">
+  <link rel="canonical" href="https://viktormonteyne.github.io/tank-quadcopter.html">
+  <link href="style.css?v=9" rel="stylesheet">
+  <script src="gallery.js" defer></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast"><div class="wrap bar">
+ <a href="./" class="brand">Viktor Monteyne</a>
+ <nav aria-label="Portfolio"><a href="./">Profile</a><a href="cansat.html">CanSat</a><a href="vex.html">VEX</a><a href="mhd-boat.html">MHD boat</a><a href="boids.html">Boids</a><a href="gravity.html">Gravity</a><a href="tank-quadcopter.html" aria-current="page">Tank-quadcopter</a><a href="smaller-projects.html">Side projects</a></nav>
+</div></header>
+<main id="main" class="wrap">
+<article class="source workshop tank-quadcopter">
+<h1 id="tank-quadcopter">Tank-quadcopter</h1>
+<p>My friends and I wanted to build a drone that could land and drive away. Our idea was to fit a propeller inside each wheel and rotate the whole wheel assembly through <strong>90°</strong> to switch between flying and driving.</p>
+<p align="center">
+  <a class="zoom" href="tank-assembly.png"><img src="tank-assembly.png" width="1472" height="680" style="width:640px" alt="Fusion model of the tank-quadcopter with all four wheels horizontal for flight" decoding="async"></a>
+  <br>
+  <em>The full assembly in flight mode, modelled in Autodesk Fusion.</em>
+</p>
+
+<h2 id="how-the-wheels-work">How the wheels work</h2>
+<p>Two parallel rails connect the front and rear wheels on each side. We originally planned to make these rails from carbon fibre. A motor at each end spins a propeller, while bearings allow the wheel around it to turn independently.</p>
+<p align="center">
+  <a class="zoom" href="tank-wheels-front.png"><img src="tank-wheels-front.png" width="986" height="466" style="width:45%" alt="Front view showing the propellers inside the wheel rims" decoding="async"></a>
+  <a class="zoom" href="tank-wheels-rear.png"><img src="tank-wheels-rear.png" width="800" height="450" style="width:38%" alt="Rear view showing the two rails and central drive motor" decoding="async"></a>
+  <br>
+  <em>Propellers and rims on the left, drive motor and connecting rails on the right.</em>
+</p>
+
+<p>For ground travel, a third motor on each side would drive one wheel through a gear train. The teeth around the rims would engage a continuous track, so the front and rear wheels would turn together.</p>
+<h2 id="switching-between-flight-and-driving">Switching between flight and driving</h2>
+<p>We chose a <strong>four-bar linkage</strong> to turn each wheel assembly upright. The driven arm pivots around A, while the lower link swings around D. The two moving ends follow different arcs, forcing the short red bracket between B and C to rotate with the wheel.</p>
+<p align="center">
+  <a class="zoom" href="tank-linkage.gif"><img src="tank-linkage.gif" width="960" height="720" style="width:480px" alt="Animation of the four-bar linkage turning the wheel from horizontal to vertical" decoding="async"></a>
+</p>
+
+<p>In this reconstruction of our CAD layout, the driven arm turns about <strong>31°</strong> to rotate the wheel through <strong>90°</strong>. The first half of that arm movement accounts for roughly 51° of wheel rotation.</p>
+<h2 id="where-we-stopped">Where we stopped</h2>
+<p>Other projects took priority just before we started building our first prototype. We reached the CAD stage, so we never tested the changeover on a physical vehicle.</p>
+<h2 id="acknowledgments">Acknowledgments</h2>
+<table>
+<thead>
+<tr>
+<th align="left">Team member</th>
+<th align="left">Contribution</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left"><strong>Viktor Monteyne</strong></td>
+<td align="left">Side panel assembly, including the wheels and propellers</td>
+</tr>
+<tr>
+<td align="left"><strong>Henry Markovits</strong></td>
+<td align="left">Drone assembly, including the four-bar linkage</td>
+</tr>
+<tr>
+<td align="left"><strong>Charlie Scott</strong></td>
+<td align="left">Electronics</td>
+</tr>
+</tbody></table>
+</article>
+<dialog aria-label="Enlarged project image"><form method="dialog"><button autofocus aria-label="Close image">×</button></form><img alt=""></dialog>
+</main>
+</body>
+</html>
