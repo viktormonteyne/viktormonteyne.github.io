@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fcfcfb">
+  <title>DTE NEA · Viktor Monteyne</title>
+  <meta name="description" content="Viktor Monteyne’s GCSE Design and Technology portfolio, with all 42 pages, video demonstrations and audio recordings.">
+  <link rel="canonical" href="https://viktormonteyne.github.io/dte-nea.html">
+  <link href="style.css?v=10" rel="stylesheet">
+  <script type="module" src="nea-reader.js?v=10dd271f81"></script>
+  <style>
+    #notebook{margin-top:20px}
+    .tools select{width:min(235px,30vw)}
+    @media(max-width:690px){
+      .tools{margin-inline:-4vw;padding-inline:4vw}
+      #pages .sheet{scroll-margin-top:70px}
+    }
+    .sheet .clip,.sheet .ref,.clip span{position:absolute;z-index:1}
+    .clip{background:transparent;display:grid;place-items:center;padding:0;border:0;overflow:visible}
+    .clip span{border-radius:50%}
+    .clip:hover,.clip:focus-visible,.ref:focus-visible{outline:2px solid #204fd3;outline-offset:-2px;box-shadow:inset 0 0 0 3px #fff}
+    .ref:hover{background:#204fd31f}
+    .clip::before,.clip::after{grid-area:1/1}
+    .show-play::before,.clip[aria-busy]::before,.clip[data-error]::before{content:"";width:clamp(22px,3.8vw,40px);aspect-ratio:1;background:#101b32ed;border:2px solid #fff;border-radius:50%;box-shadow:0 1px 6px #0004}
+    .show-play::after{content:"";width:clamp(10px,1.55vw,17px);aspect-ratio:1;background:#fff;clip-path:polygon(15% 0%,100% 50%,15% 100%)}
+    .clip[aria-busy]{cursor:progress}
+    .clip[aria-busy]::after,.clip[data-error]::after{clip-path:none;background:none;color:white;line-height:1;width:auto;height:auto;content:"…";font-weight:700}
+    .clip[data-error]::after{content:"↻"}
+    #nea-player{margin:auto;max-width:96vw;background:#101b32;width:min(96vw,1000px)}
+    #nea-player video{width:100%;height:auto;max-height:85vh;object-fit:contain;background:#000}
+    #nea-player button{z-index:1}
+    #nea-player:has(audio){width:min(96vw,530px);padding:56px 16px 16px}
+    #nea-player audio{display:block;width:100%}
+  </style>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast"><div class="wrap bar">
+ <a href="./" class="brand">Viktor Monteyne</a>
+ <nav aria-label="Portfolio"><a href="./">Profile</a><a href="cansat.html">CanSat</a><a href="vex.html">VEX</a><a href="dte-nea.html" aria-current="page">DTE NEA</a><a href="mhd-boat.html">MHD boat</a><a href="boids.html">Boids</a><a href="gravity.html">Gravity</a><a href="tank-quadcopter.html">Tank-quadcopter</a><a href="smaller-projects.html">Side projects</a></nav>
+</div></header>
+<main id="main" class="wrap">
+
+<article class="notebook">
+<div class="pagehead">
+ <h1>DTE NEA</h1>
+</div>
+<section id="notebook" aria-label="NEA Portfolio">
+ <div class="tools">
+ <h2>NEA Portfolio</h2>
+ <div class="controls" hidden>
+ <select aria-label="Jump to section" id="section">
+ <option value="1">Cover</option>
+ <option value="2">Investigating the Context</option>
+ <option value="5">Final design brief</option>
+ <option value="6">Primary user needs</option>
+ <option value="9">Product analysis</option>
+ <option value="11">Materials research</option>
+ <option value="13">Components research</option>
+ <option value="16">Research summary</option>
+ <option value="17">Initial ideas</option>
+ <option value="20">Cardboard prototype</option>
+ <option value="22">Ball positioning</option>
+ <option value="25">Electronics</option>
+ <option value="26">Colour finishes</option>
+ <option value="27">Connecting to the API</option>
+ <option value="28">Final design solution</option>
+ <option value="29">Technical specification</option>
+ <option value="30">Engineering drawings</option>
+ <option value="31">Programming</option>
+ <option value="32">Planning</option>
+ <option value="33">Manufacturing diary</option>
+ <option value="35">Final Prototype</option>
+ <option value="36">Viability</option>
+ <option value="37">Testing</option>
+ <option value="39">Feasibility</option>
+ <option value="40">Design optimisations</option>
+ <option value="41">Evaluation</option>
+ <option value="42">References and bibliography</option>
+ </select>
+ <label><span class="sr">Page</span><input id="page" type="number" inputmode="numeric" min="1" max="42" value="1"> / <span id="total">42</span></label>
+ </div>
+ <a class="openpdf" href="dte-nea.pdf?v=00781228ab" target="_blank" rel="noopener">Open PDF ↗</a>
+ </div>
+ <div id="pages" aria-label="Portfolio pages"><p class="status">Loading the portfolio…</p></div>
+ <noscript><p><a href="dte-nea.pdf?v=00781228ab">Read the full 42-page portfolio (PDF)</a></p></noscript>
+</section>
+</article>
+</main>
+<footer class="wrap"><span>Viktor &nbsp; / &nbsp; Engineering portfolio</span><a href="#top">Back to top ↑</a></footer>
+<dialog id="nea-player" aria-label="Portfolio recording"><button type="button" aria-label="Close player">×</button></dialog>
+</body>
+</html>
